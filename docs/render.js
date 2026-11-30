@@ -45,6 +45,7 @@ export function renderPage(slug) {
   wrap.appendChild(meta);
 
   page.sections.forEach(function (section) {
+    if (section.todo) return;
     const block = document.createElement(section.todo ? "div" : "section");
     if (section.todo) {
       block.className = "todo";

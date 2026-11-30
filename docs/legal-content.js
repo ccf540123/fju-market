@@ -2,7 +2,7 @@
 // 更新條款時：改 TERMS_VERSION，並同步更新資料庫 legal_documents 的 required_version。
 
 export const TERMS_VERSION = "2026-09-25";
-export const LEGAL_UPDATED_AT = "2026年10月20日";
+export const LEGAL_UPDATED_AT = "2026年11月30日";
 
 export const CONTACT_EMAIL = "support@wayfloo.com";
 
