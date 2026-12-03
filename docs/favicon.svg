@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="WAYFLOO">
-  <rect width="32" height="32" rx="8" fill="#f3f4f1"/>
-  <circle cx="11" cy="16" r="6.2" fill="none" stroke="#2f6b4f" stroke-width="2.8"/>
-  <circle cx="11" cy="16" r="2.3" fill="#2f6b4f"/>
-  <circle cx="21" cy="16" r="6.2" fill="none" stroke="#2f6b4f" stroke-width="2.8"/>
-  <circle cx="21" cy="16" r="2.3" fill="#2f6b4f"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="WAYFLOO">
+<!--
+  WAYFLOO icon, version C (bold typographic OO).
+  viewBox 0 0 1024 1024. Colors: background #2f6b4f, mark #f3f4f1.
+  Geometry: R_outer=186, stroke=61, R_inner=125,
+  pupil_r=51.5, pupil_dx=47.5, gap=18,
+  centers (317, 512) and (707, 512).
+  Pair width 762px = 74.41% of canvas
+  (inside the 76% iOS safe zone).
+-->
+  <rect width="1024" height="1024" rx="224" ry="224" fill="#2f6b4f"/>
+  <g fill="#f3f4f1">
+    <path fill-rule="evenodd" d="M 317 326 a 186 186 0 1 0 0 372 a 186 186 0 1 0 0 -372 z M 317 387 a 125 125 0 1 0 0 250 a 125 125 0 1 0 0 -250 z"/>
+    <circle cx="364.5" cy="512" r="51.5"/>
+    <path fill-rule="evenodd" d="M 707 326 a 186 186 0 1 0 0 372 a 186 186 0 1 0 0 -372 z M 707 387 a 125 125 0 1 0 0 250 a 125 125 0 1 0 0 -250 z"/>
+    <circle cx="754.5" cy="512" r="51.5"/>
+  </g>
 </svg>

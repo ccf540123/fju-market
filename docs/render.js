@@ -3,27 +3,42 @@ import { legalPages, CONTACT_EMAIL, TERMS_VERSION } from "./legal-content.js";
 function brandEyesSvg() {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("class", "brand-eyes");
-  svg.setAttribute("viewBox", "0 0 56 28");
+  svg.setAttribute("viewBox", "131 326 762 372");
   svg.setAttribute("width", "30");
   svg.setAttribute("height", "15");
   svg.setAttribute("aria-hidden", "true");
   svg.setAttribute("focusable", "false");
 
-  const parts = [
-    ["circle", { cx: "13", cy: "14", r: "10", fill: "none", stroke: "currentColor", "stroke-width": "4.2" }],
-    ["circle", { cx: "13", cy: "14", r: "3.6", fill: "currentColor" }],
-    ["circle", { cx: "43", cy: "14", r: "10", fill: "none", stroke: "currentColor", "stroke-width": "4.2" }],
-    ["circle", { cx: "43", cy: "14", r: "3.6", fill: "currentColor" }],
-  ];
+  const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+  g.setAttribute("fill", "currentColor");
 
-  parts.forEach(function (part) {
-    const el = document.createElementNS("http://www.w3.org/2000/svg", part[0]);
-    Object.keys(part[1]).forEach(function (key) {
-      el.setAttribute(key, part[1][key]);
-    });
-    svg.appendChild(el);
-  });
+  const leftRing = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  leftRing.setAttribute("fill-rule", "evenodd");
+  leftRing.setAttribute(
+    "d",
+    "M 317 326 a 186 186 0 1 0 0 372 a 186 186 0 1 0 0 -372 z M 317 387 a 125 125 0 1 0 0 250 a 125 125 0 1 0 0 -250 z"
+  );
+  const leftPupil = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+  leftPupil.setAttribute("cx", "364.5");
+  leftPupil.setAttribute("cy", "512");
+  leftPupil.setAttribute("r", "51.5");
 
+  const rightRing = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  rightRing.setAttribute("fill-rule", "evenodd");
+  rightRing.setAttribute(
+    "d",
+    "M 707 326 a 186 186 0 1 0 0 372 a 186 186 0 1 0 0 -372 z M 707 387 a 125 125 0 1 0 0 250 a 125 125 0 1 0 0 -250 z"
+  );
+  const rightPupil = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+  rightPupil.setAttribute("cx", "754.5");
+  rightPupil.setAttribute("cy", "512");
+  rightPupil.setAttribute("r", "51.5");
+
+  g.appendChild(leftRing);
+  g.appendChild(leftPupil);
+  g.appendChild(rightRing);
+  g.appendChild(rightPupil);
+  svg.appendChild(g);
   return svg;
 }
 

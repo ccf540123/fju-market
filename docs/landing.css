@@ -224,6 +224,153 @@ a {
   object-fit: cover;
   object-position: top center;
   background: var(--paper);
+  overflow: hidden;
+}
+
+/* Temporary App chrome mock until a real 逛逛 screenshot is provided */
+.app-mock {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 12px 10px;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: #f7f7f5;
+}
+
+.mock-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 8px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mock-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.mock-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.mock-logo-text {
+  font-family: var(--font-brand);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.mock-school {
+  padding: 5px 8px;
+  border: 1px solid rgba(17, 17, 17, 0.12);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.mock-search {
+  margin-bottom: 18px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.mock-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+}
+
+.mock-empty-title {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.mock-tabbar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-top: auto;
+  padding: 8px 6px 6px;
+  border-radius: 16px;
+  background: #111;
+}
+
+.mock-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.mock-tab.is-on {
+  background: #fff;
+  color: #111;
+}
+
+.mock-ico {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border: 1.8px solid currentColor;
+  border-radius: 3px;
+}
+
+.mock-ico-bag {
+  border-radius: 3px 3px 2px 2px;
+  border-top-width: 3px;
+}
+
+.mock-ico-plus {
+  position: relative;
+  border-radius: 50%;
+}
+
+.mock-ico-plus::before,
+.mock-ico-plus::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+
+.mock-ico-plus::before {
+  width: 8px;
+  height: 1.8px;
+}
+
+.mock-ico-plus::after {
+  width: 1.8px;
+  height: 8px;
+}
+
+.mock-ico-chat {
+  border-radius: 50% 50% 50% 4px;
+}
+
+.mock-ico-user {
+  border-radius: 50%;
 }
 
 /* ========== Store buttons ========== */
